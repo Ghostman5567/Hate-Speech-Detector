@@ -1,0 +1,21 @@
+# Python bytecodes
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables / IDEs
+.env
+.vscode/
+.idea/
+.DS_Store
+
+# Data and Models
+user_feedback.csv
+hate_speech_model_backup_*.pkl
+*.pkl.tmp
+
+# Large Data files (Optional: keep labeled_data.csv if small, but usually good to ignore if it's large)
+# labeled_data.csv
+
+# Plots
+confusion_matrix_retrained.png

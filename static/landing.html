@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="AI-powered hate speech and offensive language detection. Protect your platform in real-time.">
+    <title>HateGuard AI | Premium Text Analysis</title>
+
+    <link rel="stylesheet" href="/static/landing.css">
+</head>
+
+<body>
+    <!-- ── Navbar ── -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a class="nav-logo" href="/">
+                <span class="nav-logo-icon">🛡️</span>
+                <span class="nav-logo-text">HateGuard <span class="nav-logo-ai">AI</span></span>
+            </a>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span class="theme-icon-sun">☀️</span>
+                    <span class="theme-icon-moon">🌙</span>
+                </button>
+                <a href="/docs" class="btn-ghost" target="_blank">Docs</a>
+                <a href="/app" class="btn-primary">Launch App</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ── Hero ── -->
+    <section class="hero">
+        <div class="blob blob-1" aria-hidden="true"></div>
+        <div class="blob blob-2" aria-hidden="true"></div>
+        <div class="blob blob-3" aria-hidden="true"></div>
+
+        <div class="hero-inner">
+            <div class="hero-text reveal">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Systems Operational · Real-time AI
+                </div>
+                <h1 class="hero-heading">
+                    Detect <span class="grad-text">Hate Speech</span><br>Instantly with AI
+                </h1>
+                <p class="hero-sub">
+                    Protect your community with state-of-the-art NLP models. Accurately detect and filter hate speech
+                    and offensive language with unprecedented speed.
+                </p>
+                <div class="hero-ctas">
+                    <a href="/app" class="btn-primary">
+                        Start Analyzing Free
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal" aria-hidden="true">
+                <div class="stat-card stat-card--1">
+                    <div class="stat-icon">⚡</div>
+                    <div class="stat-value">&lt;50ms</div>
+                    <div class="stat-label">Latency</div>
+                </div>
+                <div class="stat-card stat-card--2">
+                    <div class="stat-icon">🎯</div>
+                    <div class="stat-value">98.5%</div>
+                    <div class="stat-label">Accuracy</div>
+                </div>
+                <div class="stat-card stat-card--3">
+                    <div class="stat-icon">🛡️</div>
+                    <div class="stat-value">1M+</div>
+                    <div class="stat-label">Texts Secured</div>
+                </div>
+
+                <div class="demo-card">
+                    <div class="demo-label">Live Analysis</div>
+                    <div class="demo-result">
+                        <span>✅</span> Safe Content
+                    </div>
+                    <div class="demo-bar-row">
+                        <span class="demo-bar-label">Confidence</span>
+                        <div class="demo-bar-track">
+                            <div class="demo-bar-fill"></div>
+                        </div>
+                        <span class="demo-bar-pct">99%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Trust Strip ── -->
+    <div class="trust-strip reveal">
+        <div class="trust-item"><span>🤖</span> State-of-the-art ML Models</div>
+        <div class="trust-sep">·</div>
+        <div class="trust-item"><span>⚡</span> Sub-second Latency</div>
+        <div class="trust-sep">·</div>
+        <div class="trust-item"><span>🔒</span> 100% Data Privacy</div>
+        <div class="trust-sep">·</div>
+        <div class="trust-item"><span>📊</span> Granular Confidence Scores</div>
+    </div>
+
+    <!-- ── Features ── -->
+    <section class="features" id="features">
+        <div class="section-inner">
+            <div class="section-label reveal">Platform Capabilities</div>
+            <h2 class="section-heading reveal">Intelligent Content <span class="grad-text">Moderation</span></h2>
+            <p class="section-sub reveal">Built for scale, engineered for precision. Ensure your platform remains a safe
+                environment for all users.</p>
+
+            <div class="carousel-container">
+                <button class="carousel-btn prev-btn" aria-label="Previous feature">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 18l-6-6 6-6" />
+                    </svg>
+                </button>
+
+                <div class="carousel-track-container">
+                    <ul class="carousel-track">
+                        <li class="carousel-slide current-slide">
+                            <div class="feature-card reveal active">
+                                <div class="feature-icon-wrap">🎯</div>
+                                <h3 class="feature-title">High Precision NLP</h3>
+                                <p class="feature-desc">Leveraging advanced Natural Language Processing to contextually
+                                    understand nuances, slang, and evolving offensive terminology.</p>
+                            </div>
+                        </li>
+                        <li class="carousel-slide">
+                            <div class="feature-card reveal">
+                                <div class="feature-icon-wrap">⚡</div>
+                                <h3 class="feature-title">Lightning Fast</h3>
+                                <p class="feature-desc">Optimized inference pipelines deliver predictions in
+                                    milliseconds, seamlessly integrating into real-time chat and feed platforms.</p>
+                            </div>
+                        </li>
+                        <li class="carousel-slide">
+                            <div class="feature-card reveal">
+                                <div class="feature-icon-wrap">🔒</div>
+                                <h3 class="feature-title">Privacy Guaranteed</h3>
+                                <p class="feature-desc">Zero data retention policy. Your user content is processed
+                                    entirely in memory and immediately discarded post-analysis.</p>
+                            </div>
+                        </li>
+                        <li class="carousel-slide">
+                            <div class="feature-card reveal">
+                                <div class="feature-icon-wrap">📊</div>
+                                <h3 class="feature-title">Deep Analytics</h3>
+                                <p class="feature-desc">Receive comprehensive JSON payloads detailing probability scores
+                                    across hate speech, offensive, and neutral classifications.</p>
+                            </div>
+                        </li>
+                        <li class="carousel-slide">
+                            <div class="feature-card reveal">
+                                <div class="feature-icon-wrap">🔄</div>
+                                <h3 class="feature-title">Active Learning</h3>
+                                <p class="feature-desc">Built-in feedback loops allow the model to continuously evolve
+                                    and adapt to specific moderation requirements of your community.</p>
+                            </div>
+                        </li>
+                        <li class="carousel-slide">
+                            <div class="feature-card reveal">
+                                <div class="feature-icon-wrap">🔌</div>
+                                <h3 class="feature-title">Developer Ready</h3>
+                                <p class="feature-desc">Robust REST APIs with comprehensive OpenAPI documentation.
+                                    Deploy and integrate via simple HTTP requests in minutes.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <button class="carousel-btn next-btn" aria-label="Next feature">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 18l6-6-6-6" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="carousel-nav">
+                <button class="carousel-indicator current-indicator" aria-label="Feature 1"></button>
+                <button class="carousel-indicator" aria-label="Feature 2"></button>
+                <button class="carousel-indicator" aria-label="Feature 3"></button>
+                <button class="carousel-indicator" aria-label="Feature 4"></button>
+                <button class="carousel-indicator" aria-label="Feature 5"></button>
+                <button class="carousel-indicator" aria-label="Feature 6"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── How It Works ── -->
+    <section class="how-it-works" id="how">
+        <div class="section-inner">
+            <div class="section-label reveal">Integration Pipeline</div>
+            <h2 class="section-heading reveal">Simple, Elegant <span class="grad-text">Workflow</span></h2>
+            <p class="section-sub reveal">Experience frictionless moderation without complex configurations.</p>
+
+            <div class="steps-row">
+                <div class="step reveal">
+                    <div class="step-number">01</div>
+                    <h3 class="step-title">Input Content</h3>
+                    <p class="step-desc">Submit raw text directly via our sleek web interface or programmatically
+                        through our robust API endpoints.</p>
+                </div>
+                <div class="step reveal">
+                    <div class="step-number">02</div>
+                    <h3 class="step-title">AI Processing</h3>
+                    <p class="step-desc">The text undergoes sanitization, tokenization, and vectorization before
+                        inference by our trained models.</p>
+                </div>
+                <div class="step reveal">
+                    <div class="step-number">03</div>
+                    <h3 class="step-title">Actionable Insights</h3>
+                    <p class="step-desc">Instantly receive a deterministic classification along with a matrix of
+                        confidence probabilities to automate moderation actions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Categories ── -->
+    <section class="categories" id="categories">
+        <div class="section-inner">
+            <div class="section-label reveal">Taxonomy</div>
+            <h2 class="section-heading reveal">Comprehensive <span class="grad-text">Detection Arrays</span></h2>
+            <p class="section-sub reveal">Our models differentiate between targeted hate and general offensiveness to
+                prevent false positives.</p>
+
+            <div class="cat-grid">
+                <div class="cat-card cat-card--red reveal">
+                    <div class="cat-tag">🚫 Hate Speech</div>
+                    <p class="cat-desc">Malicious content explicitly targeting individuals or groups based on protected
+                        characteristics (race, religion, gender, orientation).</p>
+                    <div class="cat-bar">
+                        <div class="cat-bar-fill" style="width: 88%; background: var(--error)"></div>
+                    </div>
+                </div>
+                <div class="cat-card cat-card--amber reveal">
+                    <div class="cat-tag">⚠️ Offensive Language</div>
+                    <p class="cat-desc">Profane, crude, or verbally aggressive language that violates community
+                        guidelines but lacks targeted discriminatory intent.</p>
+                    <div class="cat-bar">
+                        <div class="cat-bar-fill" style="width: 65%; background: var(--warning)"></div>
+                    </div>
+                </div>
+                <div class="cat-card cat-card--green reveal">
+                    <div class="cat-tag">✅ Clean Content</div>
+                    <p class="cat-desc">Constructive, neutral, or acceptable interactions that strictly adhere to
+                        platform safety standards and policies.</p>
+                    <div class="cat-bar">
+                        <div class="cat-bar-fill" style="width: 96%; background: var(--success)"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CTA ── -->
+    <section class="cta-section">
+        <div class="cta-blob-1"></div>
+        <div class="cta-blob-2"></div>
+        <div class="section-inner reveal">
+            <h2 class="cta-heading">Secure Your Platform <span class="grad-text">Today</span></h2>
+            <p class="cta-sub">Join forward-thinking platforms utilizing AI to foster healthier digital communities.</p>
+            <a href="/app" class="btn-primary" style="padding: 1rem 3rem; font-size: 1.1rem;">
+                Launch Analyzer
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- ── Footer ── -->
+    <footer class="footer">
+        <div class="section-inner">
+            <div class="footer-logo">
+                <span>🛡️</span> HateGuard AI
+            </div>
+            <div class="footer-links">
+                <a href="/app" class="footer-link">App</a>
+                <a href="/docs" class="footer-link" target="_blank">API Reference</a>
+                <a href="#" class="footer-link">Privacy Policy</a>
+            </div>
+            <p class="footer-copy">© 2026 HateGuard AI. Built with advanced Machine Learning technologies.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth Theme Management (Strictly Light/Dark)
+        const THEME_KEY = 'hatespeech-theme';
+        const toggle = document.getElementById('themeToggle');
+        const html = document.documentElement;
+
+        function applyTheme(t) {
+            html.setAttribute('data-theme', t);
+            localStorage.setItem(THEME_KEY, t);
+        }
+
+        // Initialize strictly with light or dark
+        const saved = localStorage.getItem(THEME_KEY);
+        const sys = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        applyTheme((saved === 'dark' || saved === 'light') ? saved : sys);
+
+        toggle.addEventListener('click', () => {
+            const current = html.getAttribute('data-theme');
+            applyTheme(current === 'dark' ? 'light' : 'dark');
+        });
+
+        // Intersection Observer for Scroll Reveal Animations
+        const revealElements = document.querySelectorAll('.reveal');
+
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.15,
+            rootMargin: "0px 0px -50px 0px"
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 20) {
+                nav.style.boxShadow = 'var(--shadow-md)';
+                nav.style.padding = '0';
+            } else {
+                nav.style.boxShadow = 'none';
+                nav.style.padding = '0';
+            }
+        });
+
+        // Add mouse move effect for feature cards
+        document.querySelectorAll('.feature-card').forEach(card => {
+            card.addEventListener('mousemove', e => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+
+        // Circular Carousel Logic
+        const track = document.querySelector('.carousel-track');
+        const slides = Array.from(track.children);
+        const nextButton = document.querySelector('.next-btn');
+        const prevButton = document.querySelector('.prev-btn');
+        const dotsNav = document.querySelector('.carousel-nav');
+        const dots = Array.from(dotsNav.children);
+
+        let currentSlide = 0;
+        let isAnimating = false;
+
+        function updateSlides() {
+            track.style.transform = `translateX(-${currentSlide * (100 / (window.innerWidth <= 600 ? 1 : window.innerWidth <= 900 ? 2 : 3))}%)`;
+
+            dots.forEach(dot => dot.classList.remove('current-indicator'));
+            if (dots[currentSlide]) dots[currentSlide].classList.add('current-indicator');
+        }
+
+        function moveToSlide(target) {
+            if (isAnimating) return;
+            isAnimating = true;
+
+            const diff = target - currentSlide;
+            const step = diff > slides.length / 2 ? -1 : 1;
+            let current = currentSlide;
+
+            function animate() {
+                current = (current + step + slides.length) % slides.length;
+                currentSlide = current;
+                updateSlides();
+
+                if (current !== target) {
+                    setTimeout(animate, 300);
+                } else {
+                    isAnimating = false;
+                }
+            }
+            animate();
+        }
+
+        nextButton.addEventListener('click', () => {
+            moveToSlide((currentSlide + 1) % slides.length);
+        });
+
+        prevButton.addEventListener('click', () => {
+            moveToSlide((currentSlide - 1 + slides.length) % slides.length);
+        });
+
+        dotsNav.addEventListener('click', e => {
+            const targetDot = e.target.closest('button');
+            if (!targetDot) return;
+            const targetIndex = dots.findIndex(dot => dot === targetDot);
+            moveToSlide(targetIndex);
+        });
+
+        // Handle resize events to recalculate layout
+        window.addEventListener('resize', updateSlides);
+    </script>
+</body>
+
+</html>

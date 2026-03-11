@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="AI-powered hate speech and offensive language detection system with real-time analysis">
+    <meta name="keywords" content="hate speech detection, offensive language, AI, NLP, text analysis">
+    <meta name="author" content="Hate Speech Detection Team">
+
+    <title>Hate Speech Detection | Analyzer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+
+<body>
+    <!-- Theme Switcher -->
+    <div class="theme-switcher" id="themeSwitcher">
+        <button class="theme-btn" data-theme="light" title="Light Theme" aria-label="Switch to Light Theme">
+            <span class="theme-icon">☀️</span>
+        </button>
+        <button class="theme-btn" data-theme="dark" title="Dark Theme" aria-label="Switch to Dark Theme">
+            <span class="theme-icon">🌙</span>
+        </button>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Hate Speech</span> Detection
+                </h1>
+                <p class="hero-subtitle">
+                    AI-powered analysis to identify hate speech and offensive language in real-time
+                </p>
+                <div class="hero-badges">
+                    <span class="badge">🤖 Machine Learning</span>
+                    <span class="badge">⚡ Real-time Analysis</span>
+                    <span class="badge">🎯 High Accuracy</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Input Section -->
+            <section class="input-section glass-card">
+                <div class="section-header">
+                    <h2 class="section-title">Analyze Text</h2>
+                    <p class="section-description">Enter text below to analyze for hate speech or offensive language</p>
+                </div>
+
+                <form id="analysisForm" class="analysis-form">
+                    <div class="input-wrapper">
+                        <textarea id="textInput" class="text-input" placeholder="Type or paste text here to analyze..."
+                            rows="6" maxlength="5000" required aria-label="Text to analyze"></textarea>
+                        <div class="input-footer">
+                            <span id="charCounter" class="char-counter">0 / 5000</span>
+                            <button type="button" id="clearBtn" class="clear-btn" aria-label="Clear text">
+                                Clear
+                            </button>
+                        </div>
+                    </div>
+
+                    <button type="submit" id="analyzeBtn" class="analyze-btn">
+                        <span class="btn-text">Analyze Text</span>
+                        <span class="btn-icon">🔍</span>
+                    </button>
+                </form>
+            </section>
+
+            <!-- Results Section -->
+            <section id="resultsSection" class="results-section glass-card hidden">
+                <div class="section-header">
+                    <h2 class="section-title">Analysis Results</h2>
+                </div>
+
+                <div id="resultsContent" class="results-content">
+                    <!-- Results will be dynamically inserted here -->
+                </div>
+            </section>
+
+            <!-- Feedback Section -->
+            <section id="feedbackSection" class="feedback-section glass-card hidden">
+                <div class="section-header">
+                    <h2 class="section-title">📝 Provide Feedback</h2>
+                    <p class="section-description">Help us improve by telling us if this classification is correct</p>
+                </div>
+
+                <form id="feedbackForm" class="feedback-form">
+                    <div class="feedback-question">
+                        <label class="feedback-label">Is this classification correct?</label>
+                        <div class="feedback-buttons">
+                            <button type="button" class="feedback-btn feedback-yes" data-correct="true">
+                                <span class="btn-icon">✅</span>
+                                <span class="btn-text">Yes, it's correct</span>
+                            </button>
+                            <button type="button" class="feedback-btn feedback-no" data-correct="false">
+                                <span class="btn-icon">❌</span>
+                                <span class="btn-text">No, it's wrong</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="correctionSection" class="correction-section hidden">
+                        <label class="feedback-label">What should the correct classification be?</label>
+                        <div class="correction-options">
+                            <label class="radio-option">
+                                <input type="radio" name="correction" value="Hate Speech" required>
+                                <span class="radio-label">
+                                    <span class="radio-icon">🚫</span>
+                                    Hate Speech
+                                </span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="correction" value="Offensive Language" required>
+                                <span class="radio-label">
+                                    <span class="radio-icon">⚠️</span>
+                                    Offensive Language
+                                </span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="correction" value="Neither" required>
+                                <span class="radio-label">
+                                    <span class="radio-icon">✅</span>
+                                    Neither
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="reason-section">
+                        <label class="feedback-label" for="feedbackReason">
+                            Please explain your reasoning (optional but helpful)
+                        </label>
+                        <textarea id="feedbackReason" class="feedback-textarea"
+                            placeholder="E.g., 'This is a quote from a movie' or 'This targets a specific group based on religion'"
+                            rows="3"></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-feedback-btn">
+                        <span class="btn-text">Submit Feedback</span>
+                        <span class="btn-icon">📤</span>
+                    </button>
+                </form>
+
+                <div id="feedbackSuccess" class="feedback-success hidden">
+                    <div class="success-icon">🎉</div>
+                    <h3 class="success-title">Thank you for your feedback!</h3>
+                    <p class="success-message">Your input helps us improve the model's accuracy.</p>
+                </div>
+            </section>
+
+            <!-- Loading State -->
+            <div id="loadingState" class="loading-state glass-card hidden">
+                <div class="loading-spinner"></div>
+                <p class="loading-text">Analyzing text...</p>
+            </div>
+
+            <!-- Info Section -->
+            <section class="info-section">
+                <div class="info-grid">
+                    <div class="info-card glass-card">
+                        <div class="info-icon">🎯</div>
+                        <h3 class="info-title">Accurate Detection</h3>
+                        <p class="info-text">Our ML model is trained on thousands of examples to accurately classify
+                            text</p>
+                    </div>
+
+                    <div class="info-card glass-card">
+                        <div class="info-icon">⚡</div>
+                        <h3 class="info-title">Real-time Analysis</h3>
+                        <p class="info-text">Get instant results with our optimized prediction pipeline</p>
+                    </div>
+
+                    <div class="info-card glass-card">
+                        <div class="info-icon">🔒</div>
+                        <h3 class="info-title">Privacy First</h3>
+                        <p class="info-text">Your text is analyzed locally and not stored on our servers</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Classification Guide -->
+            <section class="guide-section glass-card">
+                <h2 class="section-title">Classification Categories</h2>
+                <div class="guide-grid">
+                    <div class="guide-item">
+                        <div class="guide-label hate-speech">Hate Speech</div>
+                        <p class="guide-description">
+                            Text that attacks or uses discriminatory language targeting individuals or groups based on
+                            attributes such as race, religion, ethnic origin, sexual orientation, disability, or gender.
+                        </p>
+                    </div>
+
+                    <div class="guide-item">
+                        <div class="guide-label offensive">Offensive Language</div>
+                        <p class="guide-description">
+                            Text containing profanity, insults, or crude language that may be offensive but doesn't
+                            necessarily constitute hate speech.
+                        </p>
+                    </div>
+
+                    <div class="guide-item">
+                        <div class="guide-label neither">Neither</div>
+                        <p class="guide-description">
+                            Text that is neutral, constructive, or doesn't contain hate speech or offensive language.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p class="footer-text">
+                Built with ❤️ using Machine Learning |
+                <a href="/docs" class="footer-link" target="_blank">API Documentation</a>
+            </p>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
