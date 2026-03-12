@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
@@ -20,10 +20,7 @@
                 <span class="nav-logo-text">HateGuard <span class="nav-logo-ai">AI</span></span>
             </a>
             <div class="nav-actions">
-                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-                    <span class="theme-icon-sun">☀️</span>
-                    <span class="theme-icon-moon">🌙</span>
-                </button>
+    <!-- removed theme button -->
                 <a href="/docs" class="btn-ghost" target="_blank">Docs</a>
                 <a href="/app" class="btn-primary">Launch App</a>
             </div>
@@ -293,25 +290,8 @@
     </footer>
 
     <script>
-        // Smooth Theme Management (Strictly Light/Dark)
-        const THEME_KEY = 'hatespeech-theme';
-        const toggle = document.getElementById('themeToggle');
-        const html = document.documentElement;
-
-        function applyTheme(t) {
-            html.setAttribute('data-theme', t);
-            localStorage.setItem(THEME_KEY, t);
-        }
-
-        // Initialize strictly with light or dark
-        const saved = localStorage.getItem(THEME_KEY);
-        const sys = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-        applyTheme((saved === 'dark' || saved === 'light') ? saved : sys);
-
-        toggle.addEventListener('click', () => {
-            const current = html.getAttribute('data-theme');
-            applyTheme(current === 'dark' ? 'light' : 'dark');
-        });
+        // Initialize strictly with dark
+        document.documentElement.setAttribute('data-theme', 'dark');
 
         // Intersection Observer for Scroll Reveal Animations
         const revealElements = document.querySelectorAll('.reveal');

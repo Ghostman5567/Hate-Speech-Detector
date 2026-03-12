@@ -18,8 +18,7 @@ const elements = {
     resultsSection: document.getElementById('resultsSection'),
     resultsContent: document.getElementById('resultsContent'),
     loadingState: document.getElementById('loadingState'),
-    themeSwitcher: document.getElementById('themeSwitcher'),
-    themeButtons: document.querySelectorAll('.theme-btn'),
+    // Theme switcher removed
     feedbackSection: document.getElementById('feedbackSection'),
     feedbackForm: document.getElementById('feedbackForm'),
     feedbackSuccess: document.getElementById('feedbackSuccess'),
@@ -36,13 +35,10 @@ class ThemeManager {
 
     init() {
         this.applyTheme(this.currentTheme);
-        this.attachEventListeners();
     }
 
     loadTheme() {
-        const saved = localStorage.getItem(THEME_STORAGE_KEY);
-        if (saved === 'light' || saved === 'dark') return saved;
-        return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        return 'dark';
     }
 
     saveTheme(theme) {
@@ -52,24 +48,7 @@ class ThemeManager {
     applyTheme(theme) {
         document.documentElement.setAttribute('data-theme', theme);
         this.currentTheme = theme;
-        this.updateActiveButton(theme);
         this.saveTheme(theme);
-    }
-
-    updateActiveButton(theme) {
-        elements.themeButtons.forEach(btn => {
-            btn.classList.toggle('active', btn.dataset.theme === theme);
-        });
-    }
-
-    attachEventListeners() {
-        elements.themeButtons.forEach(btn => {
-            btn.addEventListener('click', () => {
-                this.applyTheme(btn.dataset.theme);
-                btn.style.transform = 'scale(1.2) rotate(15deg)';
-                setTimeout(() => { btn.style.transform = ''; }, 200);
-            });
-        });
     }
 }
 
